@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Prashik Wasnik!<br><br>I am a Software Engineering enthusiast focused on Full Stack Development , Java and C++.<br><br>⚡ Tech Stack: MongoDb, MySql, JavaScript, React, Node.js, Java And C++.<br><br>🎯 Goal: To build efficient, scalable software .<br><br>🍱 Interests: Manga (One Piece) and gaming.
+👋 Hi, I'm Prashik Wasnik!<br><br>I am a Software Engineering enthusiast focused on Full Stack Development , Java and C++.<br><br>⚡ Tech Stack: MongoDb, MySql, JavaScript, React, Node.js, Java And C++.<br><br>🎯 Goal: To build efficient, scalable software .<br><br>🍱 Interests: Anime (One Piece), Manga, Coading and gaming.
 
 
 ## 🌐 Socials:
